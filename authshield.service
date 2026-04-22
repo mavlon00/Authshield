@@ -1,0 +1,18 @@
+[Unit]
+Description=AuthShield - Security Log Monitor
+Documentation=https://github.com/your-repo/authshield
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/authshield
+ExecStart=/usr/bin/python3 /opt/authshield/authshield.py /opt/authshield/config.json
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=authshield
+
+[Install]
+WantedBy=multi-user.target
