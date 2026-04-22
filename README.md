@@ -4,13 +4,13 @@ A real-time brute-force attack detection system that monitors authentication log
 
 ## Features
 
-- 🔍 **Real-time Monitoring** - Continuously monitors SSH authentication logs
-- 🚨 **Brute-Force Detection** - Identifies multiple failed login attempts from the same IP
-- 📱 **Telegram Alerts** - Instant notifications on suspicious activity
-- ⚙️ **Configurable** - Easy JSON configuration without code changes
-- 📝 **Comprehensive Logging** - Detailed logs of all security events
-- 🛡️ **Production-Ready** - Error handling, validation, cooldown protection
-- 🚀 **Easy Deployment** - Systemd service for background operation
+-  **Real-time Monitoring** - Continuously monitors SSH authentication logs
+-  **Brute-Force Detection** - Identifies multiple failed login attempts from the same IP
+-  **Telegram Alerts** - Instant notifications on suspicious activity
+-  **Configurable** - Easy JSON configuration without code changes
+-  **Comprehensive Logging** - Detailed logs of all security events
+   **Production-Ready** - Error handling, validation, cooldown protection
+-  **Easy Deployment** - Systemd service for background operation
 
 ## Requirements
 
